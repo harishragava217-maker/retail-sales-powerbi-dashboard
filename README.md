@@ -1,5 +1,7 @@
 # Retail Sales Performance Dashboard (Power BI)
 
+![Dashboard](dashboard.png)
+
 Interactive Power BI dashboard built on 200,000 rows of retail sales data.
 
 ## Files
