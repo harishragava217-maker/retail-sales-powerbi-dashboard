@@ -3,7 +3,7 @@
 Interactive Power BI dashboard built on 200,000 rows of retail sales data.
 
 ## Files
-- `retail_Sales_Dashboard.pbix` - Power BI report
+- `retail Sales Dashboard.pbix` - Power BI report
 - `Retail_Sales_200000_Rows.zip` - source data (CSV)
 
 ## What I did
